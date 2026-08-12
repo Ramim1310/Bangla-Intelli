@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "whyUs": "Why Us",
+    "process": "Process",
+    "contact": "Contact",
+    "cta": "Get in Touch"
+  },
+  "hero": {
+    "eyebrow": "Software Solutions, Built for Bangladesh",
+    "headline": "Empowering Businesses with Intelligent Digital Solutions",
+    "subheadline": "We design and build custom software, SaaS platforms, and digital products that help businesses streamline operations, scale with confidence, and compete in a digital-first economy.",
+    "ctaPrimary": "Start Your Project",
+    "ctaSecondary": "Explore Our Services"
+  },
+  "about": {
+    "title": "About Bangla Intelligence",
+    "body": "Bangla Intelligence Software Solutions is a forward-thinking software company committed to empowering businesses through innovative, scalable, and intelligent digital solutions. We specialize in custom software development, SaaS products, web and mobile application development, and business automation systems that help organizations streamline operations, improve productivity, and accelerate growth. Based in Dhaka, we combine local market understanding with modern engineering practices to deliver software that genuinely fits the way our clients work."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Trusted technology partnership, built on collaboration and long-term thinking.",
+    "items": [
+      {
+        "title": "Custom Software Development",
+        "body": "We design and develop tailor-made software solutions that address unique business challenges, streamline operations, and improve overall organizational efficiency."
+      },
+      {
+        "title": "SaaS Product Development",
+        "body": "We build secure, scalable, and cloud-based SaaS platforms that give businesses access to powerful software anytime, anywhere, with maximum reliability and flexibility."
+      },
+      {
+        "title": "Website Development",
+        "body": "From corporate websites and business portals to e-commerce platforms and landing pages, we create modern, responsive, high-performing websites that strengthen your digital presence."
+      },
+      {
+        "title": "IT Consulting",
+        "body": "Our technology experts provide strategic IT consulting, software planning, business process analysis, and digital transformation services to help you make informed technology decisions."
+      }
+    ]
+  },
+  "whyUs": {
+    "title": "Why Choose <highlight>Bangla Intelligence</highlight>",
+    "items": [
+      {
+        "title": "Innovation & Technology",
+        "body": "We leverage modern technologies and industry best practices to build secure, scalable, future-ready software."
+      },
+      {
+        "title": "User-Centered Experience",
+        "body": "Intuitive interfaces and seamless workflows, designed so users of any technical background can work confidently."
+      },
+      {
+        "title": "Dedicated Support & Maintenance",
+        "body": "Continuous technical support, regular updates, and proactive maintenance for uninterrupted operations."
+      },
+      {
+        "title": "Transparent Collaboration",
+        "body": "Clear timelines, honest communication, and no hidden surprises at any stage of development."
+      },
+      {
+        "title": "Local Insight, Global Standards",
+        "body": "Deep understanding of the Bangladeshi market, combined with engineering practices used by leading software teams worldwide."
+      }
+    ]
+  },
+  "process": {
+    "title": "Our Development Approach",
+    "subtitle": "A clear, proven path from idea to a live, supported product.",
+    "steps": [
+      { "title": "Discovery & Consultation", "body": "We start by understanding your business, goals, and challenges through in-depth consultation." },
+      { "title": "Planning & Architecture", "body": "We define scope, technical architecture, and a realistic roadmap before writing a single line of code." },
+      { "title": "Design & Prototyping", "body": "We design intuitive interfaces and validate the user experience with prototypes before development begins." },
+      { "title": "Agile Development", "body": "Our engineers build in iterative sprints, so you see real progress and can give feedback early and often." },
+      { "title": "Testing & Quality Assurance", "body": "Every feature is rigorously tested for performance, security, and reliability before release." },
+      { "title": "Deployment & Launch", "body": "We handle deployment carefully, minimizing risk and downtime as your solution goes live." },
+      { "title": "Ongoing Support & Maintenance", "body": "After launch, we stay engaged with proactive maintenance, updates, and responsive support." }
+    ]
+  },
+  "coreValues": {
+    "title": "Our Core Values",
+    "items": [
+      { "title": "Innovation", "body": "We continuously explore new technologies and ideas to deliver smarter, more effective solutions." },
+      { "title": "Integrity", "body": "We build every relationship on honesty, transparency, and doing what we say we'll do." },
+      { "title": "Excellence", "body": "We hold our code, design, and service to a standard we'd be proud to put our name on." },
+      { "title": "Collaboration", "body": "We treat every project as a partnership, working closely with clients rather than simply for them." },
+      { "title": "Client-Centricity", "body": "Every decision starts with a simple question: does this genuinely help our client's business?" },
+      { "title": "Accountability", "body": "We take ownership of our work, timelines, and outcomes — before, during, and after every project." }
+    ]
+  },
+  "goals": {
+    "title": "Our Goals & Objectives",
+    "intro": "As we grow, we're focused on:",
+    "items": [
+      "Delivering dependable, secure, and scalable software to SMEs, startups, and growing enterprises.",
+      "Expanding our SaaS product line to address common operational challenges faced by local businesses.",
+      "Helping organizations modernize legacy systems and adopt business automation with minimal disruption.",
+      "Building long-term technology partnerships rooted in trust, communication, and measurable results.",
+      "Raising the bar for software quality and client experience in Bangladesh's growing digital economy."
+    ]
+  },
+  "targetClients": {
+    "title": "Who We Serve",
+    "categories": [
+      {
+        "title": "Small & Medium Enterprises",
+        "items": ["Local Business Organizations", "Growing Startups", "Restaurants & Hospitality", "Healthcare Organizations", "Educational Institutions"]
+      },
+      {
+        "title": "E-Commerce & Retail",
+        "items": ["Online Retailers", "Marketplace Sellers", "Direct-to-Consumer (D2C) Brands", "Super Shops", "Fashion & Lifestyle Brands", "Chain Stores"]
+      },
+      {
+        "title": "Entrepreneurs & Startups",
+        "items": ["New Business Ventures", "Startup Founders", "Digital Entrepreneurs", "Businesses Seeking Digital Transformation", "Business Incubators"]
+      },
+      {
+        "title": "Organizations Seeking Digital Transformation",
+        "items": ["Companies Adopting Business Automation", "Organizations Modernizing Legacy Systems", "Enterprises Building Custom Digital Solutions"]
+      }
+    ]
+  },
+  "vision": {
+    "title": "Vision",
+    "body1": "To become a leading software solutions company recognized for delivering <b>innovative, intelligent, and scalable digital products</b> that empower businesses of all sizes to thrive in the digital era.",
+    "body2": "We envision a future where organizations can streamline their operations, accelerate growth, and embrace <b>digital transformation</b> through reliable technology, modern SaaS platforms, and <b>customer-centric</b> software solutions."
+  },
+  "mission": {
+    "title": "Mission",
+    "points": [
+      "Our mission is to transform business ideas into <b>reliable digital solutions</b> through innovation, technical excellence, and a <b>customer-first approach</b>.",
+      "We strive to develop <b>secure, scalable, and future-ready</b> software products that enhance operational efficiency, simplify complex business processes, and enable organizations to embrace <b>digital transformation</b> with confidence."
+    ]
+  },
+  "commitment": {
+    "title": "Our Commitment",
+    "body": "Our commitment extends beyond software development. We're dedicated to helping businesses embrace digital transformation with confidence — delivering intelligent, future-ready solutions that adapt as your needs grow. Through innovation, collaboration, and a customer-first mindset, we aim to be more than a vendor: a long-term technology partner in your success."
+  },
+  "contact": {
+    "title": "Let's Build Something Great Together",
+    "subtitle": "Have a project in mind? Tell us about it — we'd love to hear from you.",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "phone": "+880 1878-107443",
+    "email": "bangla.intelligence@outlook.com",
+    "address": "Banani Corporate Area (Banani C/A), Banani, Dhaka-1213, Bangladesh",
+    "formName": "Your Name",
+    "formEmail": "Your Email",
+    "formMessage": "Tell us about your project",
+    "formSubmit": "Send Message"
+  },
+  "footer": {
+    "tagline": "Together, We Build the Future of Business.",
+    "rights": "All rights reserved."
+  }
+}
