@@ -51,7 +51,7 @@ export function SiteHeader() {
             width={644}
             height={202}
             priority
-            className="hidden h-10 w-auto md:block"
+            className="hidden h-13 w-auto md:block"
           />
           <Image
             src="/logo-icon-transparent.png"

@@ -83,7 +83,7 @@ export function SiteFooter() {
                 alt="Bangla Intelligence"
                 width={644}
                 height={202}
-                className="h-16 w-auto brightness-0 invert sm:h-24  "
+                className="h-20 w-auto brightness-0 invert sm:h-32"
               />
             </Link>
             <p
